@@ -56,7 +56,7 @@ def main():
         try:
             choice = int(input("Выберите пункт: "))
         except ValueError:
-            print("Ошибка: введите цифру.")
+            print("Ошибка: введите число от 1 до 5!")
             continue
 
         if choice == 1: add_task(tasks)

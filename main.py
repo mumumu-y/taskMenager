@@ -6,6 +6,7 @@ def show_menu():
     print("3. Отметить выполненной")
     print("4. Удалить задачу")
     print("5. Выход")
+    print("6. Помощь")
 
 def add_task(tasks):
     title = input("Введите название: ").strip()
@@ -66,6 +67,13 @@ def main():
         elif choice == 5: 
             print("Выход...")
             break
+        elif choice == 6:
+            print("\n--- ПОМОЩЬ ---")
+            print("1 - добавить задачу")
+            print("2 - посмотреть задачи")
+            print("3 - отметить выполненной")
+            print("4 - удалить задачу")
+            print("5 - выйти")
         else:
             print("Ошибка: неверный пункт меню.")
 

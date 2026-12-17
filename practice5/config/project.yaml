@@ -1,0 +1,9 @@
+name: Task Manager
+version: "1.0.0"
+developer: mumumu-y
+features:
+  - Добавление задачи
+  - Просмотр списка
+  - Отметка выполнения
+  - Удаление задачи
+debug: false

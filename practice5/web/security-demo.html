@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Защита от XSS</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 500px; margin: 40px auto; }
+        input, button { padding: 8px; font-size: 16px; }
+        #result { margin-top: 20px; padding: 10px; background: #f0f0f0; border: 1px solid #ccc; min-height: 30px; }
+    </style>
+</head>
+<body>
+    <h2>Безопасный вывод текста (защита от XSS)</h2>
+    <input type="text" id="userInput" placeholder="Введите текст или HTML-тег">
+    <button onclick="showText()">Показать</button>
+    <div id="result"></div>
+
+    <script>
+        function showText() {
+            const input = document.getElementById('userInput').value;
+            const resultDiv = document.getElementById('result');
+            // Безопасный вывод: textContent не интерпретирует HTML
+            resultDiv.textContent = input;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <name>Task Manager</name>
+    <version>1.0.0</version>
+    <developer>mumumu-y</developer>
+    <features>
+        <feature>Добавление задачи</feature>
+        <feature>Просмотр списка</feature>
+        <feature>Отметка выполнения</feature>
+        <feature>Удаление задачи</feature>
+    </features>
+    <debug>false</debug>
+</project>

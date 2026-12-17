@@ -1,0 +1,15 @@
+INFO: User logged in
+WARNING: Low disk space
+INFO: Task added
+ERROR: Database connection failed
+INFO: Task deleted
+WARNING: High memory usage
+INFO: User logged out
+ERROR: File not found
+INFO: User logged in
+WARNING: Session expired
+INFO: Task added
+ERROR: Timeout
+INFO: Task completed
+INFO: User logged in
+WARNING: Network slow
